@@ -28,7 +28,7 @@ function mensagemCliente(nome, produto, valor, valorJuros, numeroParcelas, valor
     let alert = (`******************* [VIVA MODA] *******************
 Muito obrigado por realizar a sua compra conosco Sr(a) ${nome}.
 A compra do produto ${produto}, tem um valor de: ${valor}.
-A sua compra será parcelada em ${numeroParcelas} vezes e o Sr(a) pagará: ${montanteFinal.toLocaleString ('pt-BR', {minimumFractionDigits: 2, maximumFractionDigits: 2})}}
+A sua compra será parcelada em ${numeroParcelas} vezes e o Sr(a) pagará: ${montanteFinal.toLocaleString ('pt-BR', {minimumFractionDigits: 2, maximumFractionDigits: 2})}R$
 Muito obrigado por escolher a [VIVA MODA].
 *******************************************************
 `)
